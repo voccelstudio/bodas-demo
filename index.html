@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sara & Sebastián | Nuestra Boda</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for WhatsApp Icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header id="inicio">
+        <div class="logo">
+            <span class="script-font">Sara & Sebastián</span>
+        </div>
+        <p style="letter-spacing: 5px; text-transform: uppercase; font-size: 0.9rem;">6 de Octubre, 2026</p>
+        
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nuestra-historia">Nuestra Historia</a></li>
+                <li><a href="#evento">El Evento</a></li>
+                <li><a href="#confirmar">Confirmar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <section class="photo-grid">
+            <div class="photo-item">
+                <img src="assets/couple.png" alt="Novios">
+            </div>
+            <div class="photo-item">
+                <img src="assets/details.png" alt="Detalles Boda">
+            </div>
+            <div class="photo-item">
+                <img src="assets/venue.png" alt="Locación">
+            </div>
+        </section>
+
+        <section id="nuestra-historia" class="text-center">
+            <h2 class="section-title">Bienvenidos</h2>
+            <p class="script-font" style="font-size: 1.5rem; margin-bottom: 2rem;">Estamos felices de compartir esto con ustedes</p>
+            <p>
+                Después de tantos años recorriendo el mismo camino, decidimos dar el paso más importante de nuestras vidas. 
+                Queremos que este día sea inolvidable y nada nos haría más felices que contar con su presencia en nuestra gran noche.
+            </p>
+            <div class="divider"></div>
+        </section>
+
+        <section id="evento" class="text-center event-info">
+            <h2 class="section-title">El Evento</h2>
+            <div style="margin-bottom: 2rem;">
+                <h3 style="margin-bottom: 0.5rem;">Ceremonia y Recepción</h3>
+                <p>Sábado 6 de Octubre - 19:30hs</p>
+                <p>Residencia "El Portal", Asunción, Paraguay</p>
+            </div>
+            
+            <div style="margin-bottom: 2rem;">
+                <h3 style="margin-bottom: 0.5rem;">Dress Code</h3>
+                <p>Elegante / De Punta en Blanco</p>
+            </div>
+
+            <div style="margin-bottom: 2rem;">
+                <h3 style="margin-bottom: 0.5rem;">Regalos</h3>
+                <p>Su presencia es nuestro mejor regalo. Si desean tener un detalle con nosotros, contaremos con un espacio de <strong>"Lluvia de Sobres"</strong> en la recepción.</p>
+            </div>
+
+            <a href="https://maps.app.goo.gl/YyR9p8wW7f7f7f7" target="_blank" class="map-link">Ver en Google Maps</a>
+        </section>
+
+        <section id="confirmar" class="text-center rsvp-section">
+            <h2 class="section-title">Confirmar Asistencia</h2>
+            <p style="margin-bottom: 2.5rem;">Por favor, confirmá tu lugar antes del 20 de Septiembre para que podamos organizarnos mejor.</p>
+            
+            <div style="max-width: 500px; margin: 0 auto;">
+                <form id="rsvpForm">
+                    <div class="form-group">
+                        <label for="nombre">Tu Nombre y Apellido</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Ej: Juan Pérez" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="acompanante">¿Vas con acompañante (+1)?</label>
+                        <select id="acompanante" name="acompanante" required>
+                            <option value="Sin acompañante">No, voy solo/a</option>
+                            <option value="Con 1 acompañante">Sí, llevo un acompañante</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group" id="nombreAcompananteGroup" style="display: none;">
+                        <label for="nombreAcompanante">Nombre del acompañante</label>
+                        <input type="text" id="nombreAcompanante" name="nombreAcompanante" placeholder="Nombre de tu acompañante">
+                    </div>
+
+                    <button type="submit" class="btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> Confirmar por WhatsApp
+                    </button>
+                </form>
+            </div>
+        </section>
+    </div>
+
+    <footer style="padding: 4rem 0; text-align: center; font-size: 0.8rem; color: #999; letter-spacing: 2px; text-transform: uppercase;">
+        <p>Sara & Sebastián | Paraguay 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
